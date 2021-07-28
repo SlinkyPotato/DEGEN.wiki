@@ -10,6 +10,7 @@ To begin, you'll need three things:
 1. Your own Discord bot for local development purposes.  
 You can find instructions on how to set this up [here](https://github.com/BanklessDAO/discord-bots/wiki/Discord-Bot-Setup).  
 2. A MongoDB instance to connect your bot to  
-3. A Notion account to connect your bot to
+3. A Notion account to connect your bot to  
 
-When you have all three in place, send @nonsensetwice#3475 a DM on Discord with your bot's invite link. This link will be used to invite your bot to the Garage, the official testing server of the BanklessDAO DEGEN project.
+You'll furthermore want to familiarize yourself with this project's workflow, which you can find [here](https://github.com/BanklessDAO/discord-bots/wiki/Workflow:-Git-Flow).  
+When you have all of this in place, send @nonsensetwice#3475 a DM on Discord with your bot's invite link. This link will be used to invite your bot to the Garage, the official testing server of the BanklessDAO DEGEN project.
