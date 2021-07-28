@@ -7,7 +7,8 @@ _A note about development: this is not a beginner project. If you are new dev, o
 ## Getting Started  
 
 To begin, you'll need three things:  
-1. Your own Discord bot for local development purposes  
+1. Your own Discord bot for local development purposes.  
+You can find instructions on how to set this up [here](https://github.com/BanklessDAO/discord-bots/wiki/Discord-Bot-Setup).  
 2. A MongoDB instance to connect your bot to  
 3. A Notion account to connect your bot to
 
